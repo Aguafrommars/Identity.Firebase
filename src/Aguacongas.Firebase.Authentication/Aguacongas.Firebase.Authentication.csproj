@@ -22,7 +22,7 @@
 
 	
     <ItemGroup>		
-        <PackageReference Include="Google.Apis.Auth" Version="1.78.0" />		
+        <PackageReference Include="Google.Apis.Auth" Version="1.79.0" />		
         <PackageReference Include="Microsoft.AspNetCore.Http.Abstractions" Version="2.3.14" />
         <PackageReference Include="Microsoft.Extensions.Options" Version="11.0.0" />
         <PackageReference Include="System.Text.Encodings.Web" Version="11.0.0" />
